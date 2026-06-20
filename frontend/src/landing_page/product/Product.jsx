@@ -1,6 +1,17 @@
+import Navbar from "../NavBar"
+import Hero from "./Hero"
+import Footer from "../Footer"
+import ZerodhaUniverse from "./ZerodhaUniverse"
+
 export default function Product(){
     return <>
-    <h1>Product</h1>
+    <Navbar/>
+    <Hero />
+    <ZerodhaUniverse />
+    <Footer/>
+
+
+    {/* <h1>Product</h1>
     s1: Intro
     s2: LI---KITE
     s3: RI--Console
@@ -9,6 +20,6 @@ export default function Product(){
     s6: ---Varsity mobile
     s7: ---Zerodha Universe
     s8: ---signup
-    s9: ---footer
+    s9: ---footer */}
     </>
 }

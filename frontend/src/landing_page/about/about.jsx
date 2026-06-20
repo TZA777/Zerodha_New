@@ -1,10 +1,14 @@
+import Intro from "./Intro"
+import NavBar from "../NavBar"
+import People from "./People"
+import Footer from "../Footer"
+
 export default function About(){
     return <>
-    <h1>About</h1>
-    <p>intro
-        navBar
-        people
-        footer
-        </p>
+    <NavBar />
+    <Intro />
+    <People />
+    <Footer />
+    
     </>
 }

@@ -5,6 +5,8 @@
     step2: in App.jsx wrap Route---->Routes---->BrowserRouter
     step3: check out landing page of zerodha and create necessary routes ---STRUCTURING ROUTES
 
+    NOTE: DOWNLOAD asserts from drive https://drive.google.com/drive/folders/1C-OFBepQgMq45r48PFvakTSTPyFI3a_9
+
 3. STRUCTURING HOME PAGE
     subComponents
     s1: navBar
@@ -58,3 +60,8 @@
     s1: search section
     s2: Quick Links
     s3: Footer
+
+    ---------------------------------------------------------------------------------------------------------------
+
+1. HOME PAGE
+    

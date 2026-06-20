@@ -1,6 +1,14 @@
+import NavBar from "../NavBar"
+import HeroImg from "./HeroImg"
+import Signup from "../Signup"
+import Stats from "./Stats"
+import Pricing from "./Pricing"
+import Edu from "./Edu"
+import Footer from "../Footer"
+
 export default function Home() {
   return <>
-  <h1>Home</h1>;
+  {/* <h1>Home</h1>;
   <p>
     navBar
     heroImg
@@ -10,6 +18,14 @@ export default function Home() {
     Education
     SignUp
     Footer
-</p>
+</p> */}
+<NavBar />
+<HeroImg />
+<Signup />
+<Stats />
+<Pricing />
+<Edu />
+<Signup />
+<Footer/>
   </>
 }

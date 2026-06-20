@@ -8,6 +8,7 @@ import Pricing from "./landing_page/pricing/Pricing.jsx"
 import Support from "./landing_page/support/Support.jsx"
 
 
+
 function App() {
  
 
